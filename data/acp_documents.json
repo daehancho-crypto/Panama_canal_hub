@@ -3,9 +3,15 @@
     "advisory": "https://pancanal.com/en/maritime-services/advisory-to-shipping/",
     "notices": "https://pancanal.com/en/maritime-services/notices-to-shipping/"
   },
-  "last_successful_check": "2026-12-01T01:57:02.060784+00:00",
+  "last_successful_check": "2026-12-02T02:18:59.150481+00:00",
   "warnings": [],
   "documents": [
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/11/Parametros-y-procedimientos-ANA-Nov2026.pdf",
+      "title": "Authorized Shipping Agencies",
+      "category": "advisory",
+      "first_seen": "2026-12-02T02:18:59.150481+00:00"
+    },
     {
       "url": "https://pancanal.com/wp-content/uploads/2026/11/Advisory-LoTSA-Panamax-Second-Round.pdf",
       "title": "A-43-2026 Second Round – Long-Term Slot Allocation (LoTSA) Panamax Auction",
