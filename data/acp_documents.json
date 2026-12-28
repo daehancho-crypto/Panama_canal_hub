@@ -3,9 +3,69 @@
     "advisory": "https://pancanal.com/en/maritime-services/advisory-to-shipping/",
     "notices": "https://pancanal.com/en/maritime-services/notices-to-shipping/"
   },
-  "last_successful_check": "2026-12-28T06:21:04.113785+00:00",
+  "last_successful_check": "2026-12-28T22:24:23.033460+00:00",
   "warnings": [],
   "documents": [
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/05/ADV-16-2026-Update-to-Notice-to-Shipping-N-7-%E2%80%93-Auction-Process-Information.pdf",
+      "title": "View PDF",
+      "category": "advisory",
+      "first_seen": "2026-12-28T22:24:23.033460+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/01/ADV-05-2026-Customer-Service-Survey-%E2%80%93-Request-for-Support.pdf",
+      "title": "View PDF",
+      "category": "advisory",
+      "first_seen": "2026-12-28T22:24:23.033460+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2025/01/ADV-34-2025-Modifications-to-the-Transit-Reservation-Booking-System-Tariffs-%E2%80%93-Cancellation-fee-for-Long-Term-Slot-Allocation-.pdf",
+      "title": "View PDF",
+      "category": "advisory",
+      "first_seen": "2026-12-28T22:24:23.033460+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2024/01/ADV26-2024-Increase-in-the-Maximum-Allowable-Draft-49%C2%B4.pdf",
+      "title": "View PDF",
+      "category": "advisory",
+      "first_seen": "2026-12-28T22:24:23.033460+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2024/01/ADV14-2024-Monthly-Canal-Operations-Summary-%E2%80%93-April-2024.pdf",
+      "title": "View PDF",
+      "category": "advisory",
+      "first_seen": "2026-12-28T22:24:23.033460+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2024/01/ADV04-2024-Monthly-Canal-Operations-Summary-%E2%80%93-January-2024.pdf",
+      "title": "View PDF",
+      "category": "advisory",
+      "first_seen": "2026-12-28T22:24:23.033460+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2024/01/ADV02-2024-Monthly-Canal-Operations-Summary-%E2%80%93-December-2023.pdf",
+      "title": "View PDF",
+      "category": "advisory",
+      "first_seen": "2026-12-28T22:24:23.033460+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2023/11/ADV49-2023-Monthly-Canal-Operations-Summary%E2%80%93October-2023.pdf",
+      "title": "View PDF",
+      "category": "advisory",
+      "first_seen": "2026-12-28T22:24:23.033460+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2023/01/ADV53-2023-Monthly-Canal-Operations-Summary-%E2%80%93-November-2023.pdf",
+      "title": "View PDF",
+      "category": "advisory",
+      "first_seen": "2026-12-28T22:24:23.033460+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2023/01/ADV11-2023-Additional-information-Regarding-the-Complementary-Tariffs-%E2%80%93-Disruption-Charge.pdf",
+      "title": "View PDF",
+      "category": "advisory",
+      "first_seen": "2026-12-28T22:24:23.033460+00:00"
+    },
     {
       "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV-44-26-Adjustment-to-the-Maximum-Allowable-Draft-in-the-Neopanamax-Locks.pdf",
       "title": "A-44-2026 Adjustment to the Maximum Allowable Draft in the Neopanamax Locks",
