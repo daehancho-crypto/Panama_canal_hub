@@ -3,9 +3,21 @@
     "advisory": "https://pancanal.com/en/maritime-services/advisory-to-shipping/",
     "notices": "https://pancanal.com/en/maritime-services/notices-to-shipping/"
   },
-  "last_successful_check": "2026-12-29T07:01:00.669408+00:00",
+  "last_successful_check": "2026-12-29T19:55:13.188649+00:00",
   "warnings": [],
   "documents": [
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV-46-26-Canal-Operations-Summary-November-2026.pdf",
+      "title": "View PDF",
+      "category": "advisory",
+      "first_seen": "2026-12-29T19:55:13.188649+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV-45-26-Safety-Measures-for-Deck-Operations-at-the-Panama-Canal-Locks.pdf",
+      "title": "View PDF",
+      "category": "advisory",
+      "first_seen": "2026-12-29T19:55:13.188649+00:00"
+    },
     {
       "url": "https://pancanal.com/wp-content/uploads/2026/05/ADV-16-2026-Update-to-Notice-to-Shipping-N-7-%E2%80%93-Auction-Process-Information.pdf",
       "title": "View PDF",
