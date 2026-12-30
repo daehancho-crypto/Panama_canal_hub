@@ -3,9 +3,21 @@
     "advisory": "https://pancanal.com/en/maritime-services/advisory-to-shipping/",
     "notices": "https://pancanal.com/en/maritime-services/notices-to-shipping/"
   },
-  "last_successful_check": "2026-12-30T14:25:46.272015+00:00",
+  "last_successful_check": "2026-12-30T23:36:09.923253+00:00",
   "warnings": [],
   "documents": [
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV15-2020-Suspension-of-Second-Update-to-Maximum-Allowable-Draft-at-the-Neopanamax-Locks.pdf",
+      "title": "View PDF",
+      "category": "advisory",
+      "first_seen": "2026-12-30T23:36:09.923253+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV11-2024-Monthly-Canal-Operations-Summary-March-2024.pdf",
+      "title": "View PDF",
+      "category": "advisory",
+      "first_seen": "2026-12-30T23:36:09.923253+00:00"
+    },
     {
       "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV-46-26-Canal-Operations-Summary-November-2026.pdf",
       "title": "View PDF",
