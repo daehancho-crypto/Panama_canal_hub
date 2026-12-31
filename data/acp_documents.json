@@ -3,9 +3,87 @@
     "advisory": "https://pancanal.com/en/maritime-services/advisory-to-shipping/",
     "notices": "https://pancanal.com/en/maritime-services/notices-to-shipping/"
   },
-  "last_successful_check": "2026-12-31T14:32:57.482777+00:00",
+  "last_successful_check": "2026-12-31T23:33:18.598439+00:00",
   "warnings": [],
   "documents": [
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/12/N13-2027-ISPS-Code_-1.pdf",
+      "title": "N-13-2027 - Implementation of ISPS Code Requirements at the Panama Canal",
+      "category": "notices",
+      "first_seen": "2026-12-31T23:33:18.598439+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/12/N12-2027-PCSOPEP-1.pdf",
+      "title": "N-12-2027 - Panama Canal Shipboard Oil Pollution Emergency Plan (PCSOPEP) Requirements",
+      "category": "notices",
+      "first_seen": "2026-12-31T23:33:18.598439+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/12/N11-2027-Operation-of-Commercial-1.pdf",
+      "title": "N-11-2027 - Operation of Commercial and Non-Commercial Small Craft in Panama Canal Waters",
+      "category": "notices",
+      "first_seen": "2026-12-31T23:33:18.598439+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/12/N10-2027-Operational-Equipment-1.pdf",
+      "title": "N-10-2027 - Operational Equipment Tests",
+      "category": "notices",
+      "first_seen": "2026-12-31T23:33:18.598439+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/12/N09-2027-Marine-Accidents-1.pdf",
+      "title": "N-09-2027 - Marine Accident Investigations",
+      "category": "notices",
+      "first_seen": "2026-12-31T23:33:18.598439+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/12/N08-2027-Attachment-of-Vessels_-1.pdf",
+      "title": "N-08-2027 - Attachment of Vessels by the Judicial Branch or the Public Ministry",
+      "category": "notices",
+      "first_seen": "2026-12-31T23:33:18.598439+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/12/N07-2027-Booking-system-ENE2027_-1.pdf",
+      "title": "N-07-2027 - Panama Canal Transit Reservation System",
+      "category": "notices",
+      "first_seen": "2026-12-31T23:33:18.598439+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/12/N06-2027-Embarking-or-Dissembarking-1.pdf",
+      "title": "N-06-2027 - Embarking or Disembarking During Transit",
+      "category": "notices",
+      "first_seen": "2026-12-31T23:33:18.598439+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/12/N05-2027-Official-Courtesy-and-Guest-Transits-1.pdf",
+      "title": "N-05-2027 - Official, Courtesy and Guest Transits",
+      "category": "notices",
+      "first_seen": "2026-12-31T23:33:18.598439+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/12/N04-2027-Illegal-Activities-1.pdf",
+      "title": "N-04-2027 - Illegal Activities on Transiting Vessels",
+      "category": "notices",
+      "first_seen": "2026-12-31T23:33:18.598439+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/12/N03-2027-Communication-1.pdf",
+      "title": "N-03-2027 - Communications on Transit Activities",
+      "category": "notices",
+      "first_seen": "2026-12-31T23:33:18.598439+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/12/N02-2027_Harbor_Operations.pdf",
+      "title": "N-02-2027 - Harbor Operations",
+      "category": "notices",
+      "first_seen": "2026-12-31T23:33:18.598439+00:00"
+    },
+    {
+      "url": "https://pancanal.com/wp-content/uploads/2026/12/N01-2027-Vessel-Requirements_.pdf",
+      "title": "N-01-2027 - Vessel Requirements",
+      "category": "notices",
+      "first_seen": "2026-12-31T23:33:18.598439+00:00"
+    },
     {
       "url": "https://pancanal.com/wp-content/uploads/2026/12/ADV15-2020-Suspension-of-Second-Update-to-Maximum-Allowable-Draft-at-the-Neopanamax-Locks.pdf",
       "title": "View PDF",
